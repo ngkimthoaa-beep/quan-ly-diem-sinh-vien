@@ -75,4 +75,4 @@ st.pyplot(fig)
 
 # Thông tin người tạo (thay bằng tên và MSSV thật của bạn)
 st.markdown("---")
-st.markdown("<p style='font-size:12px; text-align:center;'>Họ tên: Nguyễn Văn A | MSSV: 12345678</p>", unsafe_allow_html=True)
+st.markdown("<p style='font-size:12px; text-align:center;'>Họ tên: Ng Thị Kim Thoa | MSSV: 12345678</p>", unsafe_allow_html=True)
